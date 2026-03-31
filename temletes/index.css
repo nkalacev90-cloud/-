@@ -1,0 +1,27 @@
+.catalog{
+height: 200px;
+width: 200px;
+background-color: aqua;
+padding: 10px;
+border-radius: 10px;
+}
+body{
+    background-color: blueviolet; 
+}
+.product{
+height: 500px;
+width: 300px;
+background-color: aqua;
+padding: 10px;
+border-radius: 10px;
+}
+.fixed-block {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+}
